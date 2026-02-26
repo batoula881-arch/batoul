@@ -296,7 +296,7 @@ footer {
     bottom: 90px !important ;
     display: flex !important;
     flex-direction: column !important;
-    right: -130px ;
+    right: -100px ;
     gap: 10px;
     
   }
@@ -313,11 +313,11 @@ footer {
     border: 1px dashed #ccc !important;
     
  }
-  @media (max-width: 768px) {
+  /* @media (max-width: 768px) {
     .carousel-inner {
         left: -40px;
     }
-  }
+  } */
  .review-title {
     font-size: 20px;
     font-weight: bold;
